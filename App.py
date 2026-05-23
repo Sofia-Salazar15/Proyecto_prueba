@@ -1,5 +1,6 @@
 import streamlit as st
 import pandas as pd
+import openpyxl
  
 st.title(" Mini Análisis de Datos")
  
@@ -18,5 +19,3 @@ if archivo:
     st.bar_chart(df[col])
 else:
     st.info("Sube un archivo CSV para empezar")
-
-
